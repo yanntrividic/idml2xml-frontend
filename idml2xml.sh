@@ -30,7 +30,7 @@ esac
 DIR="$( cd -P "$(dirname $( readlink -f "$0" ))" && pwd )"
 PWD=$(readlink -f .)
 CALABASH=$DIR/calabash/calabash.sh
-HEAP=1024m
+HEAP=4096m
 
 # specify options
 while getopts ":o:d" opt; do
